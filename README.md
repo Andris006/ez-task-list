@@ -1,3 +1,5 @@
+# EZ Task List
+
 ## 🧠 About
 
 I built this project while learning JavaScript from scratch.
